@@ -1107,7 +1107,23 @@ h1, h2, h3, .brand,
   overflow: hidden;
   background: var(--card);
 }
-.compare img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.compare > figure > img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.vr-eyes {
+  aspect-ratio: 16 / 10;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4%;
+  align-items: center;
+  padding: 3%;
+  background: radial-gradient(120% 120% at 50% 0%, #1f2033 0%, #0c0c14 75%);
+}
+.vr-eyes img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(203, 166, 247, 0.35);
+}
 .compare figcaption { padding: 12px 16px 14px; color: var(--muted); font-size: 0.9rem; }
 .compare figcaption strong { display: block; color: var(--ink); font-size: 1rem; margin-bottom: 2px; }
 .page-note { color: var(--muted); font-size: 0.9rem; margin: 0 0 20px; max-width: 70ch; }
