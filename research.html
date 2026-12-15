@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      document.documentElement.setAttribute("data-theme", "dark");
+    })();
+  </script>
+  <title>Research — Fardoush Hassan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/look.css?v=6">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Fardoush Hassan</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="highlights.html">Highlights</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="myContributions.html">Project Showcase</a>
+      <a href="research.html" class="is-current">Research</a>
+      <a href="art.html">Voxel Art</a>
+      <a href="mySkills.html">My Skills</a>
+    </nav>
+    <div class="nav-tools">
+      <a href="mailto:fardoush.hassan82271@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/md-fardoush-hassan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <h1>Research</h1>
+    <p>My master’s thesis: does seeing the same information in VR, instead of on a monitor, change how people decide under time pressure?</p>
+  </section>
+
+  <main>
+    <section class="section" id="pitch">
+      <div class="wrap video-block">
+        <h2>Play the Fire Chief: 3-minute pitch</h2>
+        <p>A short video that explains the thesis from the question to the study design.</p>
+        <div class="video-frame">
+          <video controls preload="metadata">
+            <source src="videos/research-pitch.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="question">
+      <div class="wrap">
+        <h2>The research question</h2>
+        <article class="replay">
+          <p class="now-kicker">Thesis · REPLAY Game Design Masters</p>
+          <h2>Do immersive displays help people decide better?</h2>
+          <p>Under time pressure, as new information keeps arriving, do immersive displays help people take it in and make better decisions than a standard monitor showing the same data?</p>
+          <p>Fire commanders never have the full picture. Forecasts, spread predictions, drone and crew reports keep coming in, and each update can change the right move. VR could help, because you see the whole situation around you and each update appears where it happens. It could also make no difference, or make things worse. Every answer is useful.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="study">
+      <div class="wrap">
+        <h2>How the study works</h2>
+        <div class="concept-grid">
+          <article class="concept">
+            <p class="kicker">The only change</p>
+            <h3>Same data, two displays</h3>
+            <p>Every player gets exactly the same drone detections, wind forecast, simulated spread and alerts. Only the display changes: a normal monitor, or a VR headset (Meta Quest 3S).</p>
+          </article>
+          <article class="concept">
+            <p class="kicker">The task</p>
+            <h3>A short wildfire command game</h3>
+            <p>In the game, Play the Fire Chief, players give orders and watch the fire spread. Then an alert interrupts, and they have 20 seconds to react. That reaction is what I measure.</p>
+          </article>
+          <article class="concept">
+            <p class="kicker">The players</p>
+            <h3>Experts and newcomers</h3>
+            <p>32 players: 16 fire experts and 16 newcomers. Everyone plays both versions, half starting in VR and half on the monitor, so I can also ask whether experience changes the effect.</p>
+          </article>
+          <article class="concept">
+            <p class="kicker">The measures</p>
+            <h3>What the game records</h3>
+            <p>How fast each alert changes a player’s orders, whether the new order fits the alert, and how much forest is saved. After playing, players predict how the fire will spread and rate their workload (NASA-TLX).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fire">
+      <div class="wrap">
+        <h2>Why a small, real fire</h2>
+        <article class="replay">
+          <p class="now-kicker">Kalajoki, Finland · July 2021</p>
+          <h2>Small enough that every decision shows</h2>
+          <p>My first plan used the 2019 Kincade fire in California: about 31,000 hectares, two weeks, thousands of firefighters. On a fire that size one person’s orders hardly change the result. The Kalajoki fire was about 230 hectares, roughly 140 times smaller, so each order visibly changes where the fire goes. The whole fire fits on one table, and one evening plays in one session.</p>
+          <p>It is also well documented: an official lessons-learned report gives the timeline, the weather and the command decisions, and the fire front was mapped every 30 minutes. The fire in the game is generated with Cell2Fire, an open-source fire simulator, and checked against the real fire fronts. The simulator is a tool to make the fire believable in the same way on both displays. It is not the research contribution, and the study is not about training firefighters.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="status">
+      <div class="wrap">
+        <h2>Tools and status</h2>
+        <article class="replay">
+          <p class="now-kicker">Work in progress</p>
+          <h2>Building the game, results to come</h2>
+          <p>I am currently building the game in Unity, with levels on several maps, timed alerts and decision logging that works the same in VR and on a monitor. There are no results yet. I will update this page as the study progresses.</p>
+          <div class="tags">
+            <span>Unity</span>
+            <span>C#</span>
+            <span>Meta Quest 3S</span>
+            <span>Cell2Fire</span>
+            <span>Situation awareness</span>
+            <span>NASA-TLX</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <strong>Fardoush Hassan</strong>
+        <p>Erasmus Mundus scholar and Digital Games for Peace youth leader.</p>
+      </div>
+      <div class="foot-links">
+        <a href="portfolio.html">Portfolio</a>
+        <a href="https://www.linkedin.com/in/md-fardoush-hassan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="index.html">Home</a>
+        <a href="mailto:fardoush.hassan82271@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/look.js?v=3"></script>
+</body>
+</html>
